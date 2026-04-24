@@ -1,9 +1,12 @@
 {
   "name": "coffee-app",
-  "main": "expo-router/entry",
+  "main": "node_modules/expo/AppEntry.js",
   "version": "1.0.0",
   "scripts": {
     "start": "expo start",
+    "start:offline": "expo start --offline --clear",
+    "start:go": "expo start --host lan --port 8087 --clear",
+    "start:go:tunnel": "expo start --tunnel --port 8087 --clear",
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo start --android",
     "ios": "expo start --ios",
